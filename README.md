@@ -2,13 +2,16 @@
 
 # prmtspace
 
-An AI workspace for office work that runs on your own computer. Free to download and use.
+A modern AI interface for everything from office work to casual use that runs on your own computer or in the cloud.
+prmtspace also includes a mobile app (currently in testing) that connects to the desktop app. 
 
 Chat with a local or cloud model, keep your files in an Obsidian vault, read your mail, keep your
 calendar, and let agents and workflows do the repeat work. Every request that leaves your computer is
 listed in Settings, Privacy.
 
 This repository holds the installers. The app's code is kept elsewhere.
+
+For users, who want to user their own keys, or host their own local AI models, prmtspace can be used completely for free and connected to on your mobile using Tailscale. 
 
 ## Download
 
